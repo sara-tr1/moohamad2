@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التواصل | مشروع طلابي</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="demo-bar">مركز شرطة</div>
+<header><a class="brand" href="index.html"><span class="logo">ش</span><span>مركز شرطة حي بابل<small>الحلة · بابل | مشروع تصميم ويب</small></span></a><nav aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="about.html">عن المركز</a><a class="active" href="contact.html">التواصل والبلاغ التجريبي</a></nav></header>
+<main>
+<section class="page-heading"><div class="container"><p class="eyebrow">مختبر تعليمي</p><h1>نموذج البلاغ التجريبي</h1><p>اختر مثالاً تدريبياً وشاهد كيف يعمل التحقق من البيانات في JavaScript.</p></div></section>
+<section class="container section contact-grid">
+<article class="panel"><h2>بيانات البلاغ الافتراضي</h2><p class="warning">استخدم بيانات وهمية فقط. لا تدخل معلومات شخصية أو تفاصيل حادث حقيقي. لن تُرسل أي بيانات إلى الشرطة.</p>
+<form id="reportForm">
+<label for="name">الاسم الافتراضي</label><input id="name" value="مواطن تجريبي" required maxlength="60">
+<label for="email">البريد التجريبي</label><input id="email" value="student@example.com" type="email" required>
+<label for="subject">الموضوع</label><select id="subject" required><option value="lost">غرض مفقود — مثال تدريبي</option><option value="inquiry">استفسار عام — مثال تدريبي</option><option value="suggestion">اقتراح — مثال تدريبي</option></select>
+<label for="message">وصف افتراضي للبلاغ</label><textarea id="message" rows="4" maxlength="300" required>هذا مثال تدريبي عن فقدان حقيبة خيالية.</textarea>
+<p id="count" class="muted">0 / 300</p>
+<button class="btn" type="submit">إنشاء قسيمة تدريبية</button>
+<button class="btn light" type="reset">إعادة تعيين</button>
+</form>
+<div class="receipt" id="receipt" role="status" hidden><strong>قسيمة تدريبية — غير معتمدة</strong><p id="receiptText"></p><p>لم يتم إرسال البلاغ. هذه نتيجة محلية لتمرين برمجي فقط.</p></div>
+</article>
+<aside class="panel contacts"><h2>معلومات التواصل</h2><h3>الموقع</h3><p>الحلة، حي بابل، محافظة بابل، العراق.</p><p class="muted">لم يُتحقق من رقم مباشر خاص بالمركز.</p><hr><h3>الطوارئ الحقيقية في العراق</h3><div class="hotline"><strong>911</strong><span>رقم الطوارئ الموحد الرسمي</span></div><a class="text-link" href="https://ur.gov.iq/index/hot-line/">الخطوط الساخنة الرسمية — بوابة أور</a><hr><h3>أسئلة متكررة</h3><details><summary>هل يصل البلاغ إلى المركز؟</summary><p>لا، جميع العمليات محاكاة داخل المتصفح.</p></details><details><summary>هل القسيمة وثيقة رسمية؟</summary><p>لا، هي نتيجة تعليمية وليست إثباتاً لأي إجراء قانوني.</p></details><details><summary>ماذا أفعل في حالة طارئة؟</summary><p>استخدم رقم الطوارئ الموحد الرسمي 911 في العراق.</p></details></aside>
+</section>
+</main>
+<footer><div class="container footer-row"><div><strong>مركز شرطة حي بابل — نموذج طلابي</strong><p>لا يمثل وزارة الداخلية أو المركز رسمياً.</p></div><a href="https://ur.gov.iq/index/hot-line/">مصدر رقم الطوارئ الرسمي</a></div></footer>
+</body>
+</html>
